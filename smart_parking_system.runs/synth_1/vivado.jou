@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Sun Mar 29 08:20:26 2026
+# Process ID: 5968
+# Current directory: C:/Users/User/OneDrive/Desktop/4.2 Folder/smart_parking_system/smart_parking_system.runs/synth_1
+# Command line: vivado.exe -log smart_parking_system.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source smart_parking_system.tcl
+# Log file: C:/Users/User/OneDrive/Desktop/4.2 Folder/smart_parking_system/smart_parking_system.runs/synth_1/smart_parking_system.vds
+# Journal file: C:/Users/User/OneDrive/Desktop/4.2 Folder/smart_parking_system/smart_parking_system.runs/synth_1\vivado.jou
+# Running On: LAPTOP-LQ0IRJV7, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 4, Host memory: 16859 MB
+#-----------------------------------------------------------
+source smart_parking_system.tcl -notrace
